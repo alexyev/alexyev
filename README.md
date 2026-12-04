@@ -27,7 +27,6 @@ Currently: building autonomous drones @ AI@UNC and a fundraising platform for En
 ![MapLibre GL](https://img.shields.io/badge/MapLibre_GL-396CB2?style=flat-square&logo=maplibre&logoColor=white)
 ![deck.gl](https://img.shields.io/badge/deck.gl-000000?style=flat-square&logo=webgl&logoColor=white)
 ![D3](https://img.shields.io/badge/D3-F9A03C?style=flat-square&logo=d3&logoColor=white)
-![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=flat-square&logo=react&logoColor=white)
 ![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat-square&logo=react&logoColor=white)
 ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
 ![Motion](https://img.shields.io/badge/Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
@@ -138,7 +137,7 @@ Sensor glove and interactive game for injury rehab at UNC's Experimental Enginee
 | **HackPrinceton '24** | **Clara** - immigration interview simulator | Next.js, HeyGen, GPT API |
 | **HoyaHacks '25** | **AceGlass** - real-time poker assistant glasses | Raspberry Pi 5, GPT API, PyPokerEngine |
 | **Carolina Data Challenge '26** 🥇 | **Schoolscape** - community stress map of 23,595 US high schools | Python, GeoPandas, React, MapLibre, deck.gl, TypeSafe AI |
-| **MITEC Hack '26** | **Daisy** - daisy-chain radio network simulator for a 23,000-unit Exowatt P3 site | Vite, React, TypeScript, Zustand, Web Workers, Recharts |
+| **MITEC Hack '26** | **Daisy** - daisy-chain radio network simulator for a 23,000-unit Exowatt P3 site | Vite, React, TypeScript, Zustand, Web Workers |
 
 ---
 
