@@ -134,6 +134,7 @@ Sensor glove and interactive game for injury rehab at UNC's Experimental Enginee
 | **HackPrinceton '24** | **Clara** - immigration interview simulator | Next.js, HeyGen, GPT API |
 | **HoyaHacks '25** | **AceGlass** - real-time poker assistant glasses | Raspberry Pi 5, GPT API, PyPokerEngine |
 | **Carolina Data Challenge '26** 🥇 | **Schoolscape** - community stress map of 23,595 US high schools | Python, GeoPandas, React, MapLibre, deck.gl, TypeSafe AI |
+| **MITEC Hack '26** | **[Daisy](https://mitec.alexanderyevchenko.com)** - daisy-chain radio network simulator for ~80,000 Exowatt P3 units | Vite, React, TypeScript, Zustand, Web Workers, Recharts |
 
 ---
 
