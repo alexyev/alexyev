@@ -112,6 +112,9 @@ Point-in-time-correct research and backtesting engine over a 25-year, 3000+ equi
 
 ## 📦 Previously
 
+### Daisy · `TypeScript` · `React` · `Zustand` · *2026*
+Built for **MITEC Hack '26** (Exowatt challenge). [Interactive simulator](https://mitec.alexanderyevchenko.com) of how to keep every machine online while a 2,000-acre, 23,000-unit Exowatt P3 site is surveyed and built. The survey tab sends 1 to 8 lidar UTVs, each with a follow drone and its own Starlink link, across the site. The build tab grows a section from the center out while a daisy-chain mesh of corner radio modules on the units relays every machine's data to the Starlink-linked base, then fails a radio mid-build and reroutes a robot's data around it without losing a packet; click any radio to fail or repair it. Cost breakdowns from sourced prices, with a comparison against the other ways to connect the site. **React 18** + **Vite** frontend with **Zustand** state, a canvas 2D map, a **three.js** 3D view of the corner module, and terrain generated in a Web Worker, tested with **Vitest**.
+
 ### Schoolscape · `TypeScript` · `Python` · `MapLibre` · `deck.gl` · *2026*
 🥇 **1st place, Social Sciences track, Carolina Data Challenge 2026.** [Interactive map](https://schoolscape.alexanderyevchenko.com) of community stress around all 23,595 US public high schools, built on Johns Hopkins' ODIS data. Python pipeline (**pandas**, **GeoPandas**, **SciPy**, **scikit-learn**, **statsmodels**) that recovered 99.98% of spreadsheet-corrupted school IDs and ran national and regional analyses. **React** + **Vite** frontend with **MapLibre GL**, **deck.gl**, and **D3**, live stats in a Web Worker, and a plain-English "Ask the map" bar powered by **Jev** (TypeSafe AI) with a **Claude Haiku** fallback. Deployed on **Vercel**, tested with **Vitest** and **Playwright**.
 
@@ -134,6 +137,7 @@ Sensor glove and interactive game for injury rehab at UNC's Experimental Enginee
 | **HackPrinceton '24** | **Clara** - immigration interview simulator | Next.js, HeyGen, GPT API |
 | **HoyaHacks '25** | **AceGlass** - real-time poker assistant glasses | Raspberry Pi 5, GPT API, PyPokerEngine |
 | **Carolina Data Challenge '26** 🥇 | **Schoolscape** - community stress map of 23,595 US high schools | Python, GeoPandas, React, MapLibre, deck.gl, TypeSafe AI |
+| **MITEC Hack '26** | **Daisy** - daisy-chain radio network simulator for a 23,000-unit Exowatt P3 site | Vite, React, TypeScript, Zustand, Web Workers |
 
 ---
 
